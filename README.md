@@ -44,9 +44,9 @@ In the third round of enhancements, I put a great deal of work into the display 
 If I were to make further updates, I’d like to hook it to a heater and AC and give it control of both.  I’d also like to add a energy saving mode.
 
 ### The Files
-#### [Old Implementation(python/RaspberryPi)](/Thermostat-Old/)
+#### [Old Implementation(python/RaspberryPi)](https://github.com/RobertSBell/ePortfolio/tree/main/Thermostat-Old)
 
-#### [New Implementation(C++/Arduino)](/Thermostat-Enhanced/)
+#### [New Implementation(C++/Arduino)](https://github.com/RobertSBell/ePortfolio/tree/main/Thermostat-Enhanced)
 
 ### Visual Examples
 #### [Original implementation written in python running on Raspberry Pi in Ubuntu](https://youtu.be/t8UX5NL1YPQ)
