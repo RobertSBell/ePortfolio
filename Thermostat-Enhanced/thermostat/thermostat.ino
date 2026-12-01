@@ -1,7 +1,8 @@
 /*
  * Thermostat - Arduino UNO R4 WiFi Port
  *
- * Functionality:
+ *
+ * Summary of States and Functionality:
  *
  * The thermostat has three states:
  *   OFF
@@ -143,8 +144,8 @@ ThermostatState currentState = OFF;
 // THERMOSTAT SETTINGS
 // ============================================================
 
-// Default setting is 72 degrees Fahrenheit.
-int setPoint = 72;
+// Default setting is 70 degrees Fahrenheit.
+int setPoint = 70;
 
 
 // ============================================================
