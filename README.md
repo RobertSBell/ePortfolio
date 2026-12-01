@@ -68,9 +68,9 @@ During the second round of enhancements, I focused on improving trip schema whic
 During the third round of enhancements, I added a function to pages to display a placeholder image in the event the image filename specified could not be found.
 
 ### The Files
-#### [Old Implementation](/travlr-old/)
+#### [Old Implementation](https://github.com/RobertSBell/ePortfolio/tree/main/travlr-old)
 
-#### [New Implementation](/travler-enhanced/)
+#### [New Implementation](https://github.com/RobertSBell/ePortfolio/tree/main/travlr-enhanced)
 
 ### Visual Examples (Before and After)
 
